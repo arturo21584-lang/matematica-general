@@ -1,0 +1,19 @@
+project:
+  type: book
+  output-dir: _site
+
+lang: es
+
+book:
+  title: "Matemática General"
+  subtitle: "MA0101 · Guías interactivas"
+  author: "Arturo Vega Vásquez"
+  page-navigation: true
+  chapters:
+    - index.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: false
+    number-sections: false
