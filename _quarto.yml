@@ -11,6 +11,7 @@ book:
   page-navigation: true
   chapters:
     - index.qmd
+    - guia-01.qmd
 
 format:
   html:
