@@ -1,0 +1,32 @@
+# ¿Cómo trabajar con las guías? {.unnumbered}
+
+Tenga a mano un cuaderno para anotar sus conjeturas,
+hacer cálculos y justificar sus respuestas.
+
+1. **Anticipe.** Lea la pregunta y escriba qué espera que ocurra.
+
+2. **Explore.** Mueva un control a la vez. Observe qué cambia
+   y qué permanece fijo.
+
+3. **Compruebe.** Resuelva el ejercicio. Si tiene dudas,
+   consulte una pista y vuelva a intentarlo.
+
+4. **Explique.** Compare su procedimiento con la solución
+   y justifique el resultado con sus propias palabras.
+
+5. **Entregue la práctica.** Al final de cada guía, resuelva
+   los ejercicios indicados en la sección
+   **Práctica para entregar**. Muestre el procedimiento
+   y la respuesta de cada ejercicio.
+
+::: {.callout-important title="Evidencia de trabajo"}
+
+La entrega de la práctica es obligatoria en cada guía.
+
+Envíela por el medio que se indique en esa sección.
+
+Las actividades interactivas le permiten comprobar su
+comprensión y sus respuestas no se envían automáticamente
+al profesor.
+
+:::
